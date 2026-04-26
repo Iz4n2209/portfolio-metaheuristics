@@ -1,0 +1,8 @@
+filename_2015_2024 ./data/split_data/syp_100_2015_2024.csv 
+filename_2025 ./data/split_data/syp_100_2025.csv
+lo 0.005
+hi 0.05
+seed 0
+evals_greedy 1
+evals_random 10000
+evals_ls 100000
