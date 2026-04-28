@@ -82,6 +82,7 @@ ResultMH<double> AM::optimize(Problem<double>& problem, int max_evals) {
                     }
                     break;
                 case AMType::RAND:
+                
                     
                     break;
                 case AMType::BEST:
