@@ -5,16 +5,16 @@ AGG::AGG(CrossType crosstype, int population_size, double pc, double pm) : Genet
 ResultMH<double> AGG::optimize(Problem<double>& problem, int max_evals) {
     vector<vector<double>> population;
     vector<double> population_fitnesses;
-    int evals = 0;
+    unsigned int evals = 0;
 
     for (int i = 0; i < population_size; i++) {
         population.push_back(problem.createSolution());
         population_fitnesses.push_back(problem.fitness(population.back()));
-        evals++; // ESTO HAY QUE REVISARLO
+        evals++;
     }
 
     int expected_cross = pc * population_size / 2;
-    int num_mutations = pm * population_size * population[0].size();
+    int num_mutations = pm * population_size; 
 
     while (evals < max_evals) {
         vector<vector<double>> next_population;
@@ -53,7 +53,7 @@ ResultMH<double> AGG::optimize(Problem<double>& problem, int max_evals) {
         }
 
         vector<double> next_population_fitnesses;
-        for (int i = 0; i < population_size && evals < max_evals; i++) {
+        for (int i = 0; i < population_size; i++) {
             next_population_fitnesses.push_back(problem.fitness(next_population[i]));
             evals++;
         }

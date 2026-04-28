@@ -3,11 +3,10 @@
 
 AGE::AGE(CrossType crossover, int pop_size, double pm) : GeneticAlgorithm(crossover, pop_size, 1.0, pm) {}
 
-// ESTE ALGORITMO HAY QUE REVISARLO
 ResultMH<double> AGE::optimize(Problem<double>& problem, int max_evals) {
     vector<vector<double>> population;
     vector<double> population_fitnesses;
-    int evals = 0;
+    unsigned int evals = 0;
 
     for (int i = 0; i < population_size; i++) {
         population.push_back(problem.createSolution());
@@ -22,34 +21,30 @@ ResultMH<double> AGE::optimize(Problem<double>& problem, int max_evals) {
         int parent2 = tournament(population_fitnesses);
         pair<vector<double>, vector<double>> children(population[parent1], population[parent2]);
         
-        if (Random::get(0.0, 1.0) < pc) {
-            switch (crossover_type) {
-                case CrossType::ARITHMETIC:
-                    children = crossArithmetic(population[parent1], population[parent2]);
-                    break;
-                case CrossType::BLX:
-                    children = crossBLX(population[parent1], population[parent2]);
-                    break;
-            }
-            if (!problem.isValid(children.first)) problem.fix(children.first);
-            if (!problem.isValid(children.second)) problem.fix(children.second);
+        switch (crossover_type) {
+            case CrossType::ARITHMETIC:
+                children = crossArithmetic(population[parent1], population[parent2]);
+                break;
+            case CrossType::BLX:
+                children = crossBLX(population[parent1], population[parent2]);
+                break;
         }
+        if (!problem.isValid(children.first)) problem.fix(children.first);
+        if (!problem.isValid(children.second)) problem.fix(children.second);
 
-        for (int i = 0; i < num_genes; i++) {
-            if (Random::get(0.0, 1.0) < pm) {
-                mutate(children.first); 
-                if (!problem.isValid(children.first)) problem.fix(children.first);
-            }
-            if (Random::get(0.0, 1.0) < pm) {
-                mutate(children.second); 
-                if (!problem.isValid(children.second)) problem.fix(children.second);
-            }
+        if (Random::get(0.0, 1.0) < pm) {
+            mutate(children.first);
+            if (!problem.isValid(children.first)) problem.fix(children.first);
+        }
+        if (Random::get(0.0, 1.0) < pm) {
+            mutate(children.second);
+            if (!problem.isValid(children.second)) problem.fix(children.second);
         }
 
         double f1 = problem.fitness(children.first);
         evals++;
         
-        double f2 = -std::numeric_limits<double>::max();
+        double f2 = -9999;
         if (evals < max_evals) {
             f2 = problem.fitness(children.second);
             evals++;

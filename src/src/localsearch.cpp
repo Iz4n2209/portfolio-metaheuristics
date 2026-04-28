@@ -18,13 +18,20 @@ vector<pair<int,int>> LocalSearch<tDomain>::generateNeighborhood(int N) {
 }
 
 template <typename tDomain>
-ResultMH<tDomain> LocalSearch<tDomain>::optimize(Problem<tDomain> &problem, int maxevals) {
+ResultMH<tDomain> LocalSearch<tDomain>::optimize(Problem<tDomain>& problem, int maxevals) {
+    tSolution<tDomain> initial = problem.createSolution();
+    tFitness initial_fitness = problem.fitness(initial);
+    return optimizeFrom(initial, initial_fitness, problem, maxevals - 1); // -1 por la evaluación inicial
+}
+
+template <typename tDomain>
+ResultMH<tDomain> LocalSearch<tDomain>::optimizeFrom(tSolution<tDomain>& initial, tFitness initial_fitness, Problem<tDomain>& problem, int maxevals) {
     int evals = 0;
     int N = problem.getSolutionSize();
 
-    tSolution<tDomain> current = problem.createSolution();
-    tFitness current_fitness = problem.fitness(current);
-    evals++;
+    tSolution<tDomain> current = initial;
+    tFitness current_fitness = initial_fitness;
+    //evals++;
 
     vector<pair<int, int>> neighbors = generateNeighborhood(N);
 

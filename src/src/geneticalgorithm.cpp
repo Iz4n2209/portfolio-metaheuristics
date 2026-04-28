@@ -10,9 +10,10 @@ GeneticAlgorithm::GeneticAlgorithm(CrossType crossover, int pop_size, double pc,
 }
 
 int GeneticAlgorithm::tournament(const vector<double>& fitnesses, int k) {
-    int best = Random::get(0, (int)fitnesses.size() - 1);
+    int n = (int)fitnesses.size();
+    int best = Random::get(0, n - 1);
     for (int i = 1; i < k; i++) {
-        int candidate = Random::get(0, (int) fitnesses.size() - 1);
+        int candidate = Random::get(0, n - 1);
         if (fitnesses[candidate] > fitnesses[best])
             best = candidate;
     }
