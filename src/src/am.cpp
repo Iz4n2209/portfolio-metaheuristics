@@ -71,6 +71,7 @@ ResultMH<double> AM::optimize(Problem<double>& problem, int max_evals) {
             switch (type)
             {
                 case AMType::ALL:
+                {
                     for (int i = 0; i < population_size; i++) {
                         int ls_evals = min(100, (int)(max_evals - evals));
                         if (ls_evals <= 0) break;
@@ -81,12 +82,48 @@ ResultMH<double> AM::optimize(Problem<double>& problem, int max_evals) {
                         evals += ls_result.evaluations;
                     }
                     break;
+                }
                 case AMType::RAND:
-                
+                {
+                    double pls = 0.1;
+                    for (int i = 0; i < population_size; i++) {
+                        if (Random::get(0.0, 1.0) < pls) {
+                            int ls_evals = min(100, (int)(max_evals - evals));
+                            if (ls_evals <= 0) break;
+                            
+                            ResultMH<double> ls_result = ls.optimizeFrom(population[i], population_fitnesses[i], problem, ls_evals);
+                            population[i] = ls_result.solution;
+                            population_fitnesses[i] = ls_result.fitness;
+                            evals += ls_result.evaluations;
+                        }
+                    }
                     
                     break;
+                }
                 case AMType::BEST:
+                {
+                    double portion = 0.1;
+                    vector<int> indices(population_size);
+                    iota(indices.begin(), indices.end(), 0);
+                    
+                    sort(indices.begin(), indices.end(), [&](int a, int b) {
+                        return population_fitnesses[a] > population_fitnesses[b];
+                    });
+
+                    int num_best = portion * population_size;
+                    for (int i = 0; i < num_best; i++) {
+                        int idx = indices[i];
+                        int ls_evals = min(100, (int)(max_evals - evals));
+                        if (ls_evals <= 0) break;
+
+                        ResultMH<double> ls_result = ls.optimizeFrom(population[idx], population_fitnesses[idx], problem, ls_evals);
+                        population[idx] = ls_result.solution;
+                        population_fitnesses[idx] = ls_result.fitness;
+                        evals += ls_result.evaluations;
+
+                    }
                     break;
+                }
             }
         }
     }

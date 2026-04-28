@@ -2,12 +2,7 @@
 
 using namespace std;
 
-GeneticAlgorithm::GeneticAlgorithm(CrossType crossover, int pop_size, double pc, double pm) {
-    this->crossover_type = crossover;
-    this->population_size = pop_size;
-    this->pc = pc;
-    this->pm = pm;
-}
+GeneticAlgorithm::GeneticAlgorithm(CrossType crossover, int pop_size, double pc, double pm) : crossover_type(crossover), population_size(pop_size), pc(pc), pm(pm) {}
 
 int GeneticAlgorithm::tournament(const vector<double>& fitnesses, int k) {
     int n = (int)fitnesses.size();

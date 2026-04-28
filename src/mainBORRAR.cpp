@@ -51,6 +51,8 @@ int main(int argc, char *argv[]) {
     AGE age_arit(CrossType::ARITHMETIC, pop_size, pm);
     AGE age_blx (CrossType::BLX,        pop_size, pm);
     AM  am_all  (CrossType::BLX,        pop_size, pc, pm, AMType::ALL);
+    AM  am_rand (CrossType::BLX,        pop_size, pc, pm, AMType::RAND);
+    AM  am_best (CrossType::BLX,        pop_size, pc, pm, AMType::BEST);
 
     struct Config { string nombre; MH<double>* alg; };
     vector<Config> algoritmos = {
@@ -58,7 +60,9 @@ int main(int argc, char *argv[]) {
         {"AGG-BLX",  &agg_blx},
         {"AGE-Arit", &age_arit},
         {"AGE-BLX",  &age_blx},
-        {"AM-All",   &am_all}
+        {"AM-All",   &am_all},
+        {"AM-Rand",  &am_rand},
+        {"AM-Best",  &am_best}
     };
 
     const int NUM_RUNS = 50;
