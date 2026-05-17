@@ -8,6 +8,7 @@ template <typename tDomain>
 class LocalSearch : public MH<tDomain> {
 private:
     const double RATIO;
+    vector<pair<int,int>> neighborhood;
     vector<pair<int,int>> generateNeighborhood(int N);
 
 public:

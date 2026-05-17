@@ -28,34 +28,33 @@ template <typename tDomain>
 ResultMH<tDomain> LocalSearch<tDomain>::optimizeFrom(tSolution<tDomain>& initial, tFitness initial_fitness, Problem<tDomain>& problem, int maxevals) {
     int evals = 0;
     int N = problem.getSolutionSize();
-
     tSolution<tDomain> current = initial;
     tFitness current_fitness = initial_fitness;
-    //evals++;
 
-    vector<pair<int, int>> neighbors = generateNeighborhood(N);
+    if (neighborhood.empty()) neighborhood = generateNeighborhood(N);
 
+    pair<double, double> limits = problem.getSolutionDomainRange();
     bool improved = true;
+    
     while (improved && evals < maxevals) {
         improved = false;
-        Random::shuffle(neighbors);
+        Random::shuffle(neighborhood);
 
-        for (size_t i = 0; i < neighbors.size() && evals < maxevals && !improved; i++) {
-            evals++;
-            int p1 = neighbors[i].first;
-            int p2 = neighbors[i].second;
-            
-            pair<double, double> limits = problem.getSolutionDomainRange();
-
+        for (size_t i = 0; i < neighborhood.size() && evals < maxevals && !improved; i++) {
+            int p1 = neighborhood[i].first;
+            int p2 = neighborhood[i].second;
+ 
+            if (current[p1] <= limits.first) continue;
+            double intended_transfer = this->RATIO * current[p1];
+            double max_removable = min(intended_transfer, current[p1] - limits.first);
+            double amount_to_transfer = min(max_removable, limits.second - current[p2]);
+            if ((current[p2] < limits.first && amount_to_transfer < limits.first) || amount_to_transfer <= 0.0) continue;
+ 
             tSolution<tDomain> neighbor = current;
-            if (neighbor[p1] <= limits.first) continue;
-            double intended_transfer = this->RATIO * neighbor[p1];
-            double max_removable = min(intended_transfer, neighbor[p1] - limits.first);
-            double amount_to_transfer = min(max_removable, limits.second - neighbor[p2]);
-            if ((neighbor[p2] < limits.first && amount_to_transfer < limits.first) || amount_to_transfer <= 0.0) continue;
             neighbor[p1] -= amount_to_transfer;
             neighbor[p2] += amount_to_transfer;
-
+ 
+            evals++;
             tFitness neighbor_fitness = problem.fitness(neighbor);
             if (neighbor_fitness > current_fitness) {
                 current = neighbor;

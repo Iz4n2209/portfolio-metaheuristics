@@ -2,7 +2,11 @@ filename_2015_2024 ./data/split_data/ibex_35_2015_2024.csv
 filename_2025 ./data/split_data/ibex_35_2025.csv
 lo 0.005
 hi 0.08
-seed 0
+seed 42
 evals_greedy 1
 evals_random 10000
 evals_ls 100000
+pop_size 100
+max_evals 10000
+pc 0.8
+pm 0.1

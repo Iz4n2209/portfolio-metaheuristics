@@ -159,6 +159,102 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+src/age.obj: src/age.cpp.obj
+.PHONY : src/age.obj
+
+# target to build an object file
+src/age.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/age.cpp.obj
+.PHONY : src/age.cpp.obj
+
+src/age.i: src/age.cpp.i
+.PHONY : src/age.i
+
+# target to preprocess a source file
+src/age.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/age.cpp.i
+.PHONY : src/age.cpp.i
+
+src/age.s: src/age.cpp.s
+.PHONY : src/age.s
+
+# target to generate assembly for a file
+src/age.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/age.cpp.s
+.PHONY : src/age.cpp.s
+
+src/agg.obj: src/agg.cpp.obj
+.PHONY : src/agg.obj
+
+# target to build an object file
+src/agg.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/agg.cpp.obj
+.PHONY : src/agg.cpp.obj
+
+src/agg.i: src/agg.cpp.i
+.PHONY : src/agg.i
+
+# target to preprocess a source file
+src/agg.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/agg.cpp.i
+.PHONY : src/agg.cpp.i
+
+src/agg.s: src/agg.cpp.s
+.PHONY : src/agg.s
+
+# target to generate assembly for a file
+src/agg.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/agg.cpp.s
+.PHONY : src/agg.cpp.s
+
+src/am.obj: src/am.cpp.obj
+.PHONY : src/am.obj
+
+# target to build an object file
+src/am.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/am.cpp.obj
+.PHONY : src/am.cpp.obj
+
+src/am.i: src/am.cpp.i
+.PHONY : src/am.i
+
+# target to preprocess a source file
+src/am.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/am.cpp.i
+.PHONY : src/am.cpp.i
+
+src/am.s: src/am.cpp.s
+.PHONY : src/am.s
+
+# target to generate assembly for a file
+src/am.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/am.cpp.s
+.PHONY : src/am.cpp.s
+
+src/geneticalgorithm.obj: src/geneticalgorithm.cpp.obj
+.PHONY : src/geneticalgorithm.obj
+
+# target to build an object file
+src/geneticalgorithm.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj
+.PHONY : src/geneticalgorithm.cpp.obj
+
+src/geneticalgorithm.i: src/geneticalgorithm.cpp.i
+.PHONY : src/geneticalgorithm.i
+
+# target to preprocess a source file
+src/geneticalgorithm.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/geneticalgorithm.cpp.i
+.PHONY : src/geneticalgorithm.cpp.i
+
+src/geneticalgorithm.s: src/geneticalgorithm.cpp.s
+.PHONY : src/geneticalgorithm.s
+
+# target to generate assembly for a file
+src/geneticalgorithm.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/geneticalgorithm.cpp.s
+.PHONY : src/geneticalgorithm.cpp.s
+
 src/greedy.obj: src/greedy.cpp.obj
 .PHONY : src/greedy.obj
 
@@ -244,6 +340,18 @@ help:
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
+	@echo ... src/age.obj
+	@echo ... src/age.i
+	@echo ... src/age.s
+	@echo ... src/agg.obj
+	@echo ... src/agg.i
+	@echo ... src/agg.s
+	@echo ... src/am.obj
+	@echo ... src/am.i
+	@echo ... src/am.s
+	@echo ... src/geneticalgorithm.obj
+	@echo ... src/geneticalgorithm.i
+	@echo ... src/geneticalgorithm.s
 	@echo ... src/greedy.obj
 	@echo ... src/greedy.i
 	@echo ... src/greedy.s

@@ -86,11 +86,71 @@ CMakeFiles/main.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/main.cpp.s"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\main.cpp -o CMakeFiles\main.dir\main.cpp.s
 
+CMakeFiles/main.dir/src/age.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/age.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/age.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/age.cpp
+CMakeFiles/main.dir/src/age.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/src/age.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/age.cpp.obj -MF CMakeFiles\main.dir\src\age.cpp.obj.d -o CMakeFiles\main.dir\src\age.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\age.cpp
+
+CMakeFiles/main.dir/src/age.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/age.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\age.cpp > CMakeFiles\main.dir\src\age.cpp.i
+
+CMakeFiles/main.dir/src/age.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/age.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\age.cpp -o CMakeFiles\main.dir\src\age.cpp.s
+
+CMakeFiles/main.dir/src/agg.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/agg.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/agg.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/agg.cpp
+CMakeFiles/main.dir/src/agg.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/src/agg.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/agg.cpp.obj -MF CMakeFiles\main.dir\src\agg.cpp.obj.d -o CMakeFiles\main.dir\src\agg.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\agg.cpp
+
+CMakeFiles/main.dir/src/agg.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/agg.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\agg.cpp > CMakeFiles\main.dir\src\agg.cpp.i
+
+CMakeFiles/main.dir/src/agg.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/agg.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\agg.cpp -o CMakeFiles\main.dir\src\agg.cpp.s
+
+CMakeFiles/main.dir/src/am.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/am.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/am.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/am.cpp
+CMakeFiles/main.dir/src/am.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/src/am.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/am.cpp.obj -MF CMakeFiles\main.dir\src\am.cpp.obj.d -o CMakeFiles\main.dir\src\am.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\am.cpp
+
+CMakeFiles/main.dir/src/am.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/am.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\am.cpp > CMakeFiles\main.dir\src\am.cpp.i
+
+CMakeFiles/main.dir/src/am.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/am.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\am.cpp -o CMakeFiles\main.dir\src\am.cpp.s
+
+CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/geneticalgorithm.cpp
+CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj -MF CMakeFiles\main.dir\src\geneticalgorithm.cpp.obj.d -o CMakeFiles\main.dir\src\geneticalgorithm.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\geneticalgorithm.cpp
+
+CMakeFiles/main.dir/src/geneticalgorithm.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/geneticalgorithm.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\geneticalgorithm.cpp > CMakeFiles\main.dir\src\geneticalgorithm.cpp.i
+
+CMakeFiles/main.dir/src/geneticalgorithm.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/geneticalgorithm.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\geneticalgorithm.cpp -o CMakeFiles\main.dir\src\geneticalgorithm.cpp.s
+
 CMakeFiles/main.dir/src/greedy.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/greedy.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
 CMakeFiles/main.dir/src/greedy.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/greedy.cpp
 CMakeFiles/main.dir/src/greedy.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/src/greedy.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/main.dir/src/greedy.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/greedy.cpp.obj -MF CMakeFiles\main.dir\src\greedy.cpp.obj.d -o CMakeFiles\main.dir\src\greedy.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\greedy.cpp
 
 CMakeFiles/main.dir/src/greedy.cpp.i: cmake_force
@@ -105,7 +165,7 @@ CMakeFiles/main.dir/src/localsearch.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/localsearch.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
 CMakeFiles/main.dir/src/localsearch.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/localsearch.cpp
 CMakeFiles/main.dir/src/localsearch.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/src/localsearch.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/main.dir/src/localsearch.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/localsearch.cpp.obj -MF CMakeFiles\main.dir\src\localsearch.cpp.obj.d -o CMakeFiles\main.dir\src\localsearch.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\localsearch.cpp
 
 CMakeFiles/main.dir/src/localsearch.cpp.i: cmake_force
@@ -120,7 +180,7 @@ CMakeFiles/main.dir/src/portfolioproblem.cpp.obj: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/portfolioproblem.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
 CMakeFiles/main.dir/src/portfolioproblem.cpp.obj: C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/src/src/portfolioproblem.cpp
 CMakeFiles/main.dir/src/portfolioproblem.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/src/portfolioproblem.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/main.dir/src/portfolioproblem.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/portfolioproblem.cpp.obj -MF CMakeFiles\main.dir\src\portfolioproblem.cpp.obj.d -o CMakeFiles\main.dir\src\portfolioproblem.cpp.obj -c C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\src\portfolioproblem.cpp
 
 CMakeFiles/main.dir/src/portfolioproblem.cpp.i: cmake_force
@@ -134,6 +194,10 @@ CMakeFiles/main.dir/src/portfolioproblem.cpp.s: cmake_force
 # Object files for target main
 main_OBJECTS = \
 "CMakeFiles/main.dir/main.cpp.obj" \
+"CMakeFiles/main.dir/src/age.cpp.obj" \
+"CMakeFiles/main.dir/src/agg.cpp.obj" \
+"CMakeFiles/main.dir/src/am.cpp.obj" \
+"CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj" \
 "CMakeFiles/main.dir/src/greedy.cpp.obj" \
 "CMakeFiles/main.dir/src/localsearch.cpp.obj" \
 "CMakeFiles/main.dir/src/portfolioproblem.cpp.obj"
@@ -142,6 +206,10 @@ main_OBJECTS = \
 main_EXTERNAL_OBJECTS =
 
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/main.cpp.obj
+C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/age.cpp.obj
+C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/agg.cpp.obj
+C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/am.cpp.obj
+C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/geneticalgorithm.cpp.obj
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/greedy.cpp.obj
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/localsearch.cpp.obj
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/src/portfolioproblem.cpp.obj
@@ -149,7 +217,7 @@ C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMa
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/linkLibs.rsp
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/objects1.rsp
 C:/Users/Izan/Desktop/practicas_MTH/Morales_Castelar_Izan/software/main.exe: CMakeFiles/main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\main.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\src\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable C:\Users\Izan\Desktop\practicas_MTH\Morales_Castelar_Izan\software\main.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\main.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

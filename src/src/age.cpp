@@ -1,7 +1,7 @@
 #include "age.h"
 #include <limits>
 
-AGE::AGE(CrossType crossover, int pop_size, double pm) : GeneticAlgorithm(crossover, pop_size, 1.0, pm) {}
+AGE::AGE(CrossType cross_type, int pop_size, double pm) : GeneticAlgorithm(cross_type, pop_size, 1.0, pm) {}
 
 ResultMH<double> AGE::optimize(Problem<double>& problem, int max_evals) {
     vector<vector<double>> population;
@@ -16,12 +16,16 @@ ResultMH<double> AGE::optimize(Problem<double>& problem, int max_evals) {
 
     int num_genes = population[0].size();
 
+    int global_best_idx = bestIndex(population_fitnesses);
+    vector<double> best_solution = population[global_best_idx];
+    double best_fitness = population_fitnesses[global_best_idx];
+
     while (evals < max_evals) {
         int parent1 = tournament(population_fitnesses);
         int parent2 = tournament(population_fitnesses);
         pair<vector<double>, vector<double>> children(population[parent1], population[parent2]);
         
-        switch (crossover_type) {
+        switch (cross_type) {
             case CrossType::ARITHMETIC:
                 children = crossArithmetic(population[parent1], population[parent2]);
                 break;
@@ -43,11 +47,16 @@ ResultMH<double> AGE::optimize(Problem<double>& problem, int max_evals) {
 
         double f1 = problem.fitness(children.first);
         evals++;
+        if (f1 > best_fitness) { 
+            best_fitness = f1; 
+            best_solution = children.first;
+        }
         
-        double f2 = -9999;
+        double f2 = numeric_limits<double>::lowest();
         if (evals < max_evals) {
             f2 = problem.fitness(children.second);
             evals++;
+            if (f2 > best_fitness) { best_fitness = f2; best_solution = children.second; }
         }
 
         pair<vector<double>, double> best_child, worst_child;
@@ -74,6 +83,5 @@ ResultMH<double> AGE::optimize(Problem<double>& problem, int max_evals) {
         }
     }
     
-    int absolute_best = bestIndex(population_fitnesses);
-    return ResultMH<double>{population[absolute_best], population_fitnesses[absolute_best], evals};
+    return ResultMH<double>{best_solution, best_fitness, evals};
 }

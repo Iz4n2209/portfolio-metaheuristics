@@ -10,7 +10,7 @@ enum class CrossType {ARITHMETIC, BLX};
 
 class GeneticAlgorithm : public MH<double> {
 protected:
-    CrossType crossover_type;
+    CrossType cross_type;
     int population_size;
     double pc;
     double pm;
@@ -23,5 +23,5 @@ protected:
     int worstIndex(const vector<double>& fitnesses);
 
 public:
-    GeneticAlgorithm(CrossType crossover, int pop_size, double pc, double pm);
+    GeneticAlgorithm(CrossType cross_type, int pop_size, double pc, double pm);
 };

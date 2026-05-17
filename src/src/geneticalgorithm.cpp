@@ -2,7 +2,7 @@
 
 using namespace std;
 
-GeneticAlgorithm::GeneticAlgorithm(CrossType crossover, int pop_size, double pc, double pm) : crossover_type(crossover), population_size(pop_size), pc(pc), pm(pm) {}
+GeneticAlgorithm::GeneticAlgorithm(CrossType cross_type, int pop_size, double pc, double pm) : cross_type(cross_type), population_size(pop_size), pc(pc), pm(pm) {}
 
 int GeneticAlgorithm::tournament(const vector<double>& fitnesses, int k) {
     int n = (int)fitnesses.size();
@@ -22,21 +22,19 @@ void GeneticAlgorithm::mutate(vector<double>& individual) {
     
     int random_gene_1 = Random::get(0, n - 1);
     int random_gene_2 = Random::get(0, n - 1);
-    while (random_gene_2 == random_gene_1) // Para comparaciones como esta tal vez sea necesario recurrir a la tolerancia
+    while (random_gene_2 == random_gene_1)
         random_gene_2 = Random::get(0, n - 1);
 
     double transfer = RATIO * individual[random_gene_1];
     individual[random_gene_1] -= transfer;
     individual[random_gene_2] += transfer;
-
-    // Hay que comprobar que no se han violado las restricciones
 }
 
 pair<vector<double>, vector<double>> GeneticAlgorithm::crossArithmetic(const vector<double>& f1, const vector<double>& f2) {
     int n = f1.size();
     vector<double> h1(n), h2(n);
     for (int i = 0; i < f1.size(); i++) {
-        if (f1[i] != f2[i]) {   // Para comparaciones como esta tal vez sea necesario recurrir a la tolerancia
+        if (f1[i] != f2[i]) {
             double sigma = Random::get(0.0, 1.0);
             h1[i] = sigma * f1[i] + (1 - sigma) * f2[i];
             h2[i] = (1 - sigma) * f1[i] + sigma * f2[i];
@@ -44,7 +42,6 @@ pair<vector<double>, vector<double>> GeneticAlgorithm::crossArithmetic(const vec
             h1[i] = h2[i] = f1[i];
     }
 
-    // Hay que comprobar que no se han violado las restricciones
     return {h1, h2};
 }
 
@@ -53,7 +50,7 @@ pair<vector<double>, vector<double>> GeneticAlgorithm::crossBLX(const vector<dou
         vector<double> h1(n), h2(n);
 
         for (int i = 0; i < n; i++) {
-            if (f1[i] != f2[i]) {   // Para comparaciones como esta tal vez sea necesario recurrir a la tolerancia
+            if (f1[i] != f2[i]) {
                 double hmin = min(f1[i], f2[i]);
                 double hmax = max(f1[i], f2[i]);
                 double I = abs(hmax - hmin);
@@ -65,8 +62,7 @@ pair<vector<double>, vector<double>> GeneticAlgorithm::crossBLX(const vector<dou
             } else 
                 h1[i] = h2[i] = f1[i];
         }
-
-        // Hay que comprobar que no se han violado las restricciones
+        
         return {h1, h2};
 }
 
