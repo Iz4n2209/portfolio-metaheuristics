@@ -14,6 +14,10 @@
 #include "agg.h"
 #include "age.h"
 #include "am.h"
+#include "es.h"
+#include "bmb.h"
+#include "ilsbl.h"
+#include "ilses.h"
 
 using namespace std;
 using namespace chrono;
@@ -73,25 +77,21 @@ int main(int argc, char *argv[]) {
     GreedySearch greedyalg;
     RandomSearch<double> ralgalg;
     LocalSearch<double> lsalg;
-    AGG agg_arit(CrossType::ARITHMETIC, pop_size, pc, pm);
-    AGG agg_blx(CrossType::BLX, pop_size, pc, pm);
-    AGE age_arit(CrossType::ARITHMETIC, pop_size, pm);
-    AGE age_blx(CrossType::BLX, pop_size, pm);
-    AM am_all(CrossType::BLX, pop_size, pc, pm, AMType::ALL);
-    AM am_rand(CrossType::BLX, pop_size, pc, pm, AMType::RAND);
     AM am_best(CrossType::BLX, pop_size, pc, pm, AMType::BEST);
+    BMB bmbalg;
+    ILS_BL ilsblalg;
+    ES esalg;
+    ILS_ES ilsesalg;
 
     vector<AlgoritmoConfig> algoritmos = {
-        {"Greedy", &greedyalg, evals_greedy},
-        {"RandomSearch", &ralgalg, evals_random},
-        {"LocalSearch", &lsalg, evals_ls},
-        {"AGG-Arit", &agg_arit, max_evals},
-        {"AGG-BLX", &agg_blx, max_evals},
-        {"AGE-Arit", &age_arit, max_evals},
-        {"AGE-BLX", &age_blx, max_evals},
-        {"AM-All", &am_all, max_evals},
-        {"AM-Rand", &am_rand, max_evals},
-        {"AM-Best", &am_best, max_evals}
+        {"Greedy",      &greedyalg, evals_greedy},
+        {"RandomSearch",&ralgalg,   evals_random},
+        {"LocalSearch", &lsalg,     evals_ls},
+        {"AM-Best",     &am_best,   max_evals},
+        {"BMB",         &bmbalg,    max_evals},
+        {"ILS-BL",      &ilsblalg,  max_evals},
+        {"ES",          &esalg,     max_evals},
+        {"ILS-ES",      &ilsesalg,  max_evals}
     };
 
     cout << "\n2015-2024: " << filename_2015_2024 << endl;
