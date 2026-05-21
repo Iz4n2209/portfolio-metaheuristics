@@ -24,16 +24,15 @@ vector<double> ILS::mutate(vector<double> s, Problem<double>& problem) {
 }
 
 ResultMH<double> ILS::optimize(Problem<double>& problem, int maxevals) {
-    unsigned int evals = 0;
+    int evals = 0;
     int evals_per_iter = maxevals / n_iters;
 
     vector<double> s = problem.createSolution();
     double fitness_s = problem.fitness(s);
     evals++;
 
-    ResultMH<double> result = localSearch(s, fitness_s, problem, evals_per_iter - 1);
+    ResultMH<double> result = algorithm(s, fitness_s, problem, evals_per_iter - 1);
     evals += result.evaluations;
-
     vector<double> best_solution = result.solution;
     double best_fitness = result.fitness;
 

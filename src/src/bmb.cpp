@@ -4,7 +4,7 @@
 BMB::BMB(int n_iters) : MH<double>(), ls(0.4), n_iters(n_iters) {}
 
 ResultMH<double> BMB::optimize(Problem<double>& problem, int maxevals) {
-    unsigned int evals = 0;
+    int evals = 0;
     int evals_per_iters = maxevals / n_iters;
 
     double best_fitness = numeric_limits<double>::lowest();
