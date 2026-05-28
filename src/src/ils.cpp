@@ -41,7 +41,7 @@ ResultMH<double> ILS::optimize(Problem<double>& problem, int maxevals) {
         double mutated_fitness = problem.fitness(mutated);
         evals++;
 
-        ResultMH<double> local_result = localSearch(mutated, mutated_fitness, problem, evals_per_iter - 1);
+        ResultMH<double> local_result = algorithm(mutated, mutated_fitness, problem, evals_per_iter - 1);
         evals += local_result.evaluations;
 
         if (local_result.fitness > best_fitness) {

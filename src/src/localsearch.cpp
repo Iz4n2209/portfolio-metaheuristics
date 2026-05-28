@@ -21,7 +21,8 @@ template <typename tDomain>
 ResultMH<tDomain> LocalSearch<tDomain>::optimize(Problem<tDomain>& problem, int maxevals) {
     tSolution<tDomain> initial = problem.createSolution();
     tFitness initial_fitness = problem.fitness(initial);
-    return optimizeFrom(initial, initial_fitness, problem, maxevals - 1); // -1 por la evaluación inicial
+    ResultMH<tDomain> result = optimizeFrom(initial, initial_fitness, problem, maxevals - 1);
+    return ResultMH<tDomain>(result.solution, result.fitness, result.evaluations + 1);
 }
 
 template <typename tDomain>
@@ -48,7 +49,7 @@ ResultMH<tDomain> LocalSearch<tDomain>::optimizeFrom(tSolution<tDomain>& initial
             double intended_transfer = this->RATIO * current[p1];
             double max_removable = min(intended_transfer, current[p1] - limits.first);
             double amount_to_transfer = min(max_removable, limits.second - current[p2]);
-            if ((current[p2] < limits.first && amount_to_transfer < limits.first) || amount_to_transfer <= 0.0) continue;
+            if ((current[p2] < limits.first && amount_to_transfer < limits.first - current[p2]) || amount_to_transfer <= 0.0) continue;
  
             tSolution<tDomain> neighbor = current;
             neighbor[p1] -= amount_to_transfer;

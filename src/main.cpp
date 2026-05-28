@@ -84,14 +84,14 @@ int main(int argc, char *argv[]) {
     ILS_ES ilsesalg;
 
     vector<AlgoritmoConfig> algoritmos = {
-        {"Greedy",      &greedyalg, evals_greedy},
-        {"RandomSearch",&ralgalg,   evals_random},
-        {"LocalSearch", &lsalg,     evals_ls},
-        {"AM-Best",     &am_best,   max_evals},
-        {"BMB",         &bmbalg,    max_evals},
-        {"ILS-BL",      &ilsblalg,  max_evals},
-        {"ES",          &esalg,     max_evals},
-        {"ILS-ES",      &ilsesalg,  max_evals}
+        {"Greedy", &greedyalg, evals_greedy},
+        {"RandomSearch",&ralgalg, evals_random},
+        {"LocalSearch", &lsalg, evals_ls},
+        {"AM-Best", &am_best, max_evals},
+        {"BMB", &bmbalg,  max_evals},
+        {"ILS-BL", &ilsblalg, max_evals},
+        {"ES", &esalg, max_evals},
+        {"ILS-ES", &ilsesalg, max_evals}
     };
 
     cout << "\n2015-2024: " << filename_2015_2024 << endl;
@@ -125,7 +125,7 @@ int main(int argc, char *argv[]) {
             sum_fitness_2025 += problema_2025.fitness(result.solution);
             sum_beneficio_2025 += problema_2025.getProfit(result.solution);
 
-            if (file_boxplot.is_open()) file_boxplot << algoritmos[i].nombre << "," << result.fitness << "\n";
+            if (file_boxplot.is_open() && algoritmos[i].nombre != "RandomSearch") file_boxplot << algoritmos[i].nombre << "," << result.fitness << "\n";
         }
 
         printf("%-15s\t%.3f\t\t%.3f\t\t%.3f\t\t%d\t\t%.3f\n",

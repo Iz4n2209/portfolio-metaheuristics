@@ -22,6 +22,7 @@ ResultMH<double> BMB::optimize(Problem<double>& problem, int maxevals) {
             best_solution = result.solution;
             best_fitness = result.fitness;
         }
+        
     }
 
     return ResultMH<double>(best_solution, best_fitness, evals);
