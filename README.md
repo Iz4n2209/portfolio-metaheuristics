@@ -37,7 +37,7 @@ The stock counts are the number of columns actually present in each CSV file.
 | `Greedy` | Rank stocks by profit minus an average-covariance penalty and fill the portfolio from the top, up to `hi` each | 1 |
 | `RandomSearch` | Sample random valid portfolios, keep the best | 10,000 |
 | `LocalSearch` | First-improvement search; a move transfers a share of one stock's weight to another | 100,000 (500,000 for S&P 500) |
-| `AM-Best` | Memetic algorithm: generational GA with BLX-α crossover, plus local search on the best individual | 10,000 |
+| `AM-Best` | Memetic algorithm: generational GA with BLX-α crossover, plus local search on the best 10 % of the population every 10 generations | 10,000 |
 | `BMB` | Multi-start: independent local searches from random starts, budget split evenly | 10,000 |
 | `ILS-BL` | Iterated local search: perturb 20 % of the positions, then local search | 10,000 |
 | `ES` | Simulated annealing with a modified Cauchy cooling schedule | 10,000 |
